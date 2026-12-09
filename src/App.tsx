@@ -1034,6 +1034,50 @@ function App() {
 
                 <div className="innovation-item">
                   <div className="innovation-header">
+                    <span className="innovation-icon"><PxIcon name="brush" /></span>
+                    <h4>Interactive Portfolio</h4>
+                  </div>
+                  <div className="innovation-details">
+                    <div className="project-preview">
+                      <div className="preview-image">
+                        <span className="preview-icon"><PxIcon name="gamepad" /></span>
+                      </div>
+                      <div className="preview-info">
+                        <span className="project-type">Portfolio</span>
+                        <span className="project-url">junre.dev</span>
+                      </div>
+                    </div>
+                    <div className="innovation-tech">
+                      <span className="tech-badge">React</span>
+                      <span className="tech-badge">TypeScript</span>
+                      <span className="tech-badge">CSS3</span>
+                    </div>
+                    <div className="innovation-description">
+                      <p>Gamified portfolio with parallax scrolling and a walkable character</p>
+                    </div>
+                    <div className="project-features">
+                      <span className="feature"><PxIcon name="gamepad" /> Gamified UI</span>
+                      <span className="feature"><PxIcon name="tree-pine" /> Parallax Background</span>
+                      <span className="feature"><PxIcon name="user" /> Animated Character</span>
+                    </div>
+                    <div className="project-preview-frame">
+                      <div className="preview-header">
+                        <span className="preview-label">Current Portfolio</span>
+                        <span className="preview-link"><PxIcon name="gamepad" /> You're on it now</span>
+                      </div>
+                      <div className="portfolio-preview">
+                        <div className="preview-placeholder">
+                          <span className="preview-icon-large"><PxIcon name="gamepad" /></span>
+                          <p>This site</p>
+                          <span className="preview-subtitle">Keep scrolling for more</span>
+                        </div>
+                      </div>
+                    </div>
+                  </div>
+                </div>
+
+                <div className="innovation-item">
+                  <div className="innovation-header">
                     <span className="innovation-icon"><PxIcon name="teach" /></span>
                     <h4>Kana Practice</h4>
                   </div>
@@ -1078,44 +1122,45 @@ function App() {
 
                 <div className="innovation-item">
                   <div className="innovation-header">
-                    <span className="innovation-icon"><PxIcon name="brush" /></span>
-                    <h4>Interactive Portfolio</h4>
+                    <span className="innovation-icon"><PxIcon name="heart" /></span>
+                    <h4>Wedding Invitation</h4>
                   </div>
                   <div className="innovation-details">
                     <div className="project-preview">
                       <div className="preview-image">
-                        <span className="preview-icon"><PxIcon name="gamepad" /></span>
+                        <span className="preview-icon"><PxIcon name="heart" /></span>
                       </div>
                       <div className="preview-info">
-                        <span className="project-type">Portfolio</span>
-                        <span className="project-url">junre.dev</span>
+                        <span className="project-type">Digital Invitation</span>
+                        <span className="project-url">zapicojunredexter.github.io/wedding-demo</span>
                       </div>
                     </div>
                     <div className="innovation-tech">
-                      <span className="tech-badge">React</span>
-                      <span className="tech-badge">TypeScript</span>
+                      <span className="tech-badge">HTML5</span>
                       <span className="tech-badge">CSS3</span>
+                      <span className="tech-badge">JavaScript</span>
+                      <span className="tech-badge">Lenis</span>
                     </div>
                     <div className="innovation-description">
-                      <p>Gamified portfolio with parallax scrolling and a walkable character</p>
+                      <p>Wedding invitation with a tap-to-open envelope, countdown, story timeline, and RSVP</p>
                     </div>
                     <div className="project-features">
-                      <span className="feature"><PxIcon name="gamepad" /> Gamified UI</span>
-                      <span className="feature"><PxIcon name="tree-pine" /> Parallax Background</span>
-                      <span className="feature"><PxIcon name="user" /> Animated Character</span>
+                      <span className="feature"><PxIcon name="calendar" /> Live Countdown</span>
+                      <span className="feature"><PxIcon name="image" /> Gallery Lightbox</span>
+                      <span className="feature"><PxIcon name="smartphone" /> Mobile-First Design</span>
                     </div>
                     <div className="project-preview-frame">
                       <div className="preview-header">
-                        <span className="preview-label">Current Portfolio</span>
-                        <span className="preview-link"><PxIcon name="gamepad" /> You're on it now</span>
+                        <span className="preview-label">Live Preview</span>
+                        <a href="https://zapicojunredexter.github.io/wedding-demo/" target="_blank" rel="noopener noreferrer" className="preview-link">
+                          <PxIcon name="external-link" /> Open Full Site
+                        </a>
                       </div>
-                      <div className="portfolio-preview">
-                        <div className="preview-placeholder">
-                          <span className="preview-icon-large"><PxIcon name="gamepad" /></span>
-                          <p>This site</p>
-                          <span className="preview-subtitle">Keep scrolling for more</span>
-                        </div>
-                      </div>
+                      <ProjectPreviewFrame
+                        src="https://zapicojunredexter.github.io/wedding-demo/"
+                        title="Wedding Invitation Preview"
+                        href="https://zapicojunredexter.github.io/wedding-demo/"
+                      />
                     </div>
                   </div>
                 </div>
@@ -1203,50 +1248,6 @@ function App() {
                         src="https://zapicojunredexter.github.io/nice-shot-creatives/"
                         title="Nice Shot Creatives Preview"
                         href="https://zapicojunredexter.github.io/nice-shot-creatives/"
-                      />
-                    </div>
-                  </div>
-                </div>
-
-                <div className="innovation-item">
-                  <div className="innovation-header">
-                    <span className="innovation-icon"><PxIcon name="zap" /></span>
-                    <h4>Pokedex</h4>
-                  </div>
-                  <div className="innovation-details">
-                    <div className="project-preview">
-                      <div className="preview-image">
-                        <span className="preview-icon"><PxIcon name="zap" /></span>
-                      </div>
-                      <div className="preview-info">
-                        <span className="project-type">Pokemon Database</span>
-                        <span className="project-url">pokedex.com</span>
-                      </div>
-                    </div>
-                    <div className="innovation-tech">
-                      <span className="tech-badge">HTML5</span>
-                      <span className="tech-badge">CSS3</span>
-                      <span className="tech-badge">JavaScript</span>
-                    </div>
-                    <div className="innovation-description">
-                      <p>Simple Pokemon lookup with search</p>
-                    </div>
-                    <div className="project-features">
-                      <span className="feature"><PxIcon name="search" /> Search Functionality</span>
-                      <span className="feature"><PxIcon name="smartphone" /> Responsive Design</span>
-                      <span className="feature"><PxIcon name="gamepad" /> Pokemon Database</span>
-                    </div>
-                    <div className="project-preview-frame">
-                      <div className="preview-header">
-                        <span className="preview-label">Live Preview</span>
-                        <a href="https://zapicojunredexter.github.io/pokedex/" target="_blank" rel="noopener noreferrer" className="preview-link">
-                          <PxIcon name="external-link" /> Open Full Site
-                        </a>
-                      </div>
-                      <ProjectPreviewFrame
-                        src="https://zapicojunredexter.github.io/pokedex/"
-                        title="Pokedex Preview"
-                        href="https://zapicojunredexter.github.io/pokedex/"
                       />
                     </div>
                   </div>
@@ -1423,6 +1424,50 @@ function App() {
                         src="https://zapicojunredexter.github.io/ce-portfolio/"
                         title="CE Portfolio Preview"
                         href="https://zapicojunredexter.github.io/ce-portfolio/"
+                      />
+                    </div>
+                  </div>
+                </div>
+
+                <div className="innovation-item">
+                  <div className="innovation-header">
+                    <span className="innovation-icon"><PxIcon name="zap" /></span>
+                    <h4>Pokedex</h4>
+                  </div>
+                  <div className="innovation-details">
+                    <div className="project-preview">
+                      <div className="preview-image">
+                        <span className="preview-icon"><PxIcon name="zap" /></span>
+                      </div>
+                      <div className="preview-info">
+                        <span className="project-type">Pokemon Database</span>
+                        <span className="project-url">pokedex.com</span>
+                      </div>
+                    </div>
+                    <div className="innovation-tech">
+                      <span className="tech-badge">HTML5</span>
+                      <span className="tech-badge">CSS3</span>
+                      <span className="tech-badge">JavaScript</span>
+                    </div>
+                    <div className="innovation-description">
+                      <p>Simple Pokemon lookup with search</p>
+                    </div>
+                    <div className="project-features">
+                      <span className="feature"><PxIcon name="search" /> Search Functionality</span>
+                      <span className="feature"><PxIcon name="smartphone" /> Responsive Design</span>
+                      <span className="feature"><PxIcon name="gamepad" /> Pokemon Database</span>
+                    </div>
+                    <div className="project-preview-frame">
+                      <div className="preview-header">
+                        <span className="preview-label">Live Preview</span>
+                        <a href="https://zapicojunredexter.github.io/pokedex/" target="_blank" rel="noopener noreferrer" className="preview-link">
+                          <PxIcon name="external-link" /> Open Full Site
+                        </a>
+                      </div>
+                      <ProjectPreviewFrame
+                        src="https://zapicojunredexter.github.io/pokedex/"
+                        title="Pokedex Preview"
+                        href="https://zapicojunredexter.github.io/pokedex/"
                       />
                     </div>
                   </div>
